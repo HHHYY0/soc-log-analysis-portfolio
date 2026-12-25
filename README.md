@@ -1,12 +1,17 @@
-# SOC & Log Analysis Portfolio
+# SOC Log Analysis Portfolio
 
-This repository documents my hands-on blue team labs, log analysis exercises, and incident response reports as a penultimate-year Cybersecurity student at Monash University.
+A hands-on cybersecurity portfolio documenting simulated Security Operations Center (SOC) investigations, log triage, timeline reconstruction, IoC extraction, and remediation recommendations.
 
-## Focus Areas
-- Windows & Linux Log Analysis
-- Network Traffic Analysis (Wireshark / PCAP)
-- Cloud Security & IAM Fundamentals
-- Python Security Automation
+## Projects
 
-## Labs & Reports
-*(Coming soon in Weeks 2–3)*
+| # | Project | Focus Area | Tooling | Status |
+| :--- | :--- | :--- | :--- | :--- |
+| 1 | [SSH Brute Force & Post-Exploitation Analysis](./project-1-ssh-analysis/README.md) | Linux `auth.log`, brute force, `sudo` payload staging | Git Bash (`grep`) | Completed |
+| 2 | *Planned* | Web / Windows / Network forensics | TBD | Planned |
+
+## Core Skills Demonstrated
+- Log filtering and incident triage
+- Attack timeline reconstruction
+- Indicators of Compromise (IoCs) identification
+- Containment, credential rotation, and SSH hardening guidance
+- Git & GitHub documentation workflow
