@@ -13,11 +13,11 @@ This investigation analyzes a sanitized HTTP access log (`access.log`) to separa
 
 ## 2. Investigation Methodology
 
-### Step 1: Volume Triage (Top Requesting IPs)
+### Step 1: Log Sanitization & Volume Triage (Top Requesting IPs)
 ```bash
 awk '{print $1}' access.log | sort | uniq -c | sort -nr
 ```
-**Finding:** `203.0.113.77` generated the highest request volume (7 requests after removing file-creation artifacts such as `mkdir`, `cat`, and `EOF`), far above internal clients (`192.168.1.20`, `192.168.1.25`, `10.0.1.15` with 1 request each).
+**Finding:** `203.0.113.77` generated the highest request volume (7 requests after removing command-line artifacts such as `mkdir`, `cat`, and `EOF` from `access.log`), far above internal clients (`192.168.1.20`, `192.168.1.25`, `10.0.1.15` with 1 request each). Note: in-place `>` redirection on the same file truncates logs first, so small files were cleaned manually/verified with `cat access.log`, while large files can use a temporary file (`> access.clean.log && mv access.clean.log access.log`).
 
 ### Step 2: Signature Filtering (Recon & Injection)
 ```bash
