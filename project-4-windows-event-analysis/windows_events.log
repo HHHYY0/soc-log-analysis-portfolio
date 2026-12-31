@@ -1,0 +1,6 @@
+2026-12-24T10:01:05Z EventID=4625 User=administrator SrcIP=198.51.100.40 LogonType=3 Status=Failure
+2026-12-24T10:01:08Z EventID=4625 User=administrator SrcIP=198.51.100.40 LogonType=3 Status=Failure
+2026-12-24T10:01:12Z EventID=4625 User=administrator SrcIP=198.51.100.40 LogonType=3 Status=Failure
+2026-12-24T10:02:00Z EventID=4624 User=svc_backup SrcIP=10.0.0.8 LogonType=3 Status=Success
+2026-12-24T10:03:14Z EventID=4688 User=svc_backup Process=powershell.exe Cmd="powershell -enc SQBFAFgA"
+2026-12-24T10:03:20Z EventID=4688 User=admin_ops Process=cmd.exe Cmd="whoami"
