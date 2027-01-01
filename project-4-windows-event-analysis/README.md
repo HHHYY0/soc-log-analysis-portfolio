@@ -28,3 +28,6 @@ grep -iE "powershell|encodedcommand|-enc" windows_events.log
 1. **Contain:** Isolate `10.0.0.8`, review `svc_backup` permissions/credentials, and inspect full PowerShell script block / module logs if enabled.
 2. **Validate:** Confirm whether `198.51.100.40` is blocked at the perimeter and check `admin_ops` activity for context.
 3. **Harden:** Restrict `LogonType=3` / service accounts where applicable and alert on encoded PowerShell execution.
+
+### Detection Rule (Sigma)
+Added `powershell_encoded_command.yml` to translate the CLI triage logic (`EventID=4688` + `-enc`) into a portable SIEM detection rule.
