@@ -18,3 +18,8 @@ A hands-on cybersecurity portfolio documenting simulated Security Operations Cen
 - Indicators of Compromise (IoCs) identification and false-positive/risk separation
 - Containment, patching, and hardening guidance
 - Git & GitHub documentation workflow
+
+## Detection Engineering & Triage Highlights
+- **From CLI Triage to Portable Rules:** Translated manual log-hunting queries (Project 4: Windows `EventID 4688` + `-enc`) into a standardized **Sigma rule** (`powershell_encoded_command.yml`) mapped to `MITRE ATT&CK T1059.001`.
+- **Signal Over Noise:** Prioritized confirmed/high-risk behavior (e.g., `4624` login followed by encoded `4688` execution) over isolated failed attempts (`4625`).
+- **False Positive Awareness:** Documented legitimate IT admin usage and single-indicator blind spots rather than treating every keyword match as a confirmed compromise.
